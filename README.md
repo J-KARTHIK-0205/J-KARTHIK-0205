@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Sahith Sai Pasupula</h1>
+<h1 align="center">Hi 👋, I'm Jangala Karthik</h1>
 <h3 align="center">AI Developer | Full Stack Developer | Engineering Student</h3>
 
 <p align="center">
@@ -59,8 +59,8 @@
 ## 🌐 Connect With Me
 
 - GitHub: https://github.com/sahith8639
-- LinkedIn: [https://linkedin.com/in/your-linkedin](https://www.linkedin.com/in/sahith-pasupula-332b3133b/)
-- Email: sahithsaipasupula@gmail.com
+- LinkedIn: [https://linkedin.com/in/your-linkedin](https://www.linkedin.com/in/jangala-karthik-3a0aa633b/)
+- Email: jangalakarthik9@gmail.com
 
 ---
 
