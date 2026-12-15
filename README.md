@@ -58,8 +58,8 @@
 
 ## 🌐 Connect With Me
 
-- GitHub: https://github.com/sahith8639
-- LinkedIn: [https://linkedin.com/in/your-linkedin](https://www.linkedin.com/in/jangala-karthik-3a0aa633b/)
+- GitHub: (https://github.com/J-KARTHIK-0205)
+- LinkedIn: (https://www.linkedin.com/in/jangala-karthik-3a0aa633b/)
 - Email: jangalakarthik9@gmail.com
 
 ---
