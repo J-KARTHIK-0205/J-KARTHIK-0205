@@ -43,15 +43,15 @@
 ##📊Git Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sahith8639&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=J-KARTHIK-0205&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sahith8639&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=J-KARTHIK-0205&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahith8639&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=J-KARTHIK-0205&layout=compact&theme=tokyonight" />
 </p>
 
 ---
