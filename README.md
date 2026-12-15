@@ -27,7 +27,7 @@
 
 ## 🌟 Featured Projects
 
-- 🌐 IntelliFAQ – Intelligent FAQ Chatbot
+- 🌐 Business CRM Mobile Application
 - 🌍 Language Translation Tool
 - 🧠 Neuro-Symbolic AI System
 - 🏙️ UrbanPulse Smart City Platform
