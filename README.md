@@ -28,17 +28,8 @@
 ## 🌟 Featured Projects
 
 - 🌐 Business CRM Mobile Application
-- 🌍 Language Translation Tool
-- 🧠 Neuro-Symbolic AI System
-- 🏙️ UrbanPulse Smart City Platform
-- 👁️ Vision AI Learning Platform
 
 ---
-
-## 🚀My Projects
-- https://intellifaq.onrender.com/
-- https://language-translation-tool-4aul.onrender.com/
-- https://melodymind-ai.onrender.com/
 
 ##📊Git Stats
 
